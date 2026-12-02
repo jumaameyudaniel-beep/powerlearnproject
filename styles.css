@@ -93,3 +93,73 @@ input, textarea {
   font-weight: bold;
   color: #15803d;
 }
+
+
+
+
+
+/* CONTACT PAGE STYLING */
+
+.contact-section {
+    max-width: 650px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #f4f4f4;
+    border-radius: 10px;
+}
+
+.contact-section h2,
+.contact-info h2 {
+    text-align: center;
+    color: #222;
+}
+
+.contact-section p {
+    text-align: center;
+    line-height: 1.6;
+}
+
+.contact-section form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.contact-section label {
+    font-weight: bold;
+}
+
+.contact-section input,
+.contact-section textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.contact-section button {
+    padding: 12px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.contact-section button:hover {
+    background-color: #0056b3;
+}
+
+.contact-info {
+    text-align: center;
+    margin: 40px auto;
+    line-height: 1.8;
+}
+
+@media (max-width: 600px) {
+    .contact-section {
+        margin: 20px;
+        padding: 20px;
+    }
+}
